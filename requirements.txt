@@ -1,0 +1,8 @@
+onnx
+onnxruntime
+pandas
+numpy
+scikit-learn
+openpyxl   
+librosa
+tensorflow

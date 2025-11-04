@@ -1,0 +1,4 @@
+audio_name,directory,Sound,label
+c1575580-a916-4236-964a-dbb4e324f3e1.wav,/test_input/raw_audio/HS/c1575580-a916-4236-964a-dbb4e324f3e1.wav,HS,0
+590e2a07-4ece-4ab5-82e8-e75c9c9ac153.wav,/test_input/raw_audio/LS/590e2a07-4ece-4ab5-82e8-e75c9c9ac153.wav,LS,1
+163-4354.wav,/test_input/raw_audio/Noise/163-4354.wav,Noise,2
